@@ -30,18 +30,18 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">Horror tales, American</dc:subject>
-		<dc:subject id="subject-2">Haunted houses--Fiction</dc:subject>
-		<dc:subject id="subject-3">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-4">Horror tales</dc:subject>
-		<dc:subject id="subject-5">American fiction--20th century</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062085</meta>
+		<dc:subject id="subject-2">Haunted houses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008105495</meta>
+		<dc:subject id="subject-3">Fantasy fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85047114</meta>
+		<dc:subject id="subject-4">Horror tales</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85062084</meta>
+		<dc:subject id="subject-5">American fiction--20th century</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85004320</meta>
 		<meta property="schema:genre">Horror</meta>
